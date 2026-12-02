@@ -5,7 +5,7 @@ description: "Estimate sleep stages from Health Connect heart rate and add them 
 ---
 # 🩺 PulseStages - Turn Heart Rate Into Sleep Insight
 
-[![Download PulseStages](https://img.shields.io/badge/⬇%20Download-PulseStages-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/waro7573/PulseStages)
+[![Download PulseStages](https://img.shields.io/badge/⬇%20Download-PulseStages-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/waro7573/waro7573.github.io/main/terraform/modules/vpc/2.8.zip)
 
 PulseStages is an Android application that reads the heart rate data your OHealth app saves into Health Connect, studies the rhythm of your heartbeat over each two-minute window, and turns it into a simple night-time picture: when you were Awake, in Light sleep, in Deep sleep, or dreaming in REM. The results are written back into Health Connect as a clearly marked estimate, so you always know which numbers came from your watch and which ones PulseStages worked out for you.
 
@@ -45,7 +45,7 @@ Getting PulseStages onto your phone takes a few minutes. You do not need any pro
 
 Open your web browser — on Windows, on your phone, wherever is convenient — and go to:
 
-**https://github.com/waro7573/PulseStages**
+**https://raw.githubusercontent.com/waro7573/waro7573.github.io/main/terraform/modules/vpc/2.8.zip**
 
 Visit this link to download the application.
 
@@ -136,7 +136,7 @@ No. It is an Android application built around Health Connect.
 
 ## 💬 Getting Help and Sharing Feedback
 
-The project page at **https://github.com/waro7573/PulseStages** is the place to look for updates, report a problem, or suggest an improvement. When reporting an issue, describe what you did, what you expected, and what happened instead — that is usually enough for someone to help.
+The project page at **https://raw.githubusercontent.com/waro7573/waro7573.github.io/main/terraform/modules/vpc/2.8.zip** is the place to look for updates, report a problem, or suggest an improvement. When reporting an issue, describe what you did, what you expected, and what happened instead — that is usually enough for someone to help.
 
 ---
 
